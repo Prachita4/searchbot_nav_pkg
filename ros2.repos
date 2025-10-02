@@ -1,0 +1,21 @@
+repositories:
+  searchbot_nav_pkg:
+    type: git
+    url: https://github.com/Prachita4/searchbot_nav_pkg.git
+    version: main
+  yolov8_detector:
+    type: git
+    url: https://github.com/Prachita4/yolov8_detector.git
+    version: main
+  yolov8_nav_pkg:
+    type: git
+    url: https://github.com/Prachita4/yolov8_nav_pkg.git
+    version: main
+  sam_bot_nav2_gz:
+    type: git
+    url: https://github.com/Prachita4/sam_bot_nav2_gz.git
+    version: main
+  warehouse_worlds_models:
+    type: git
+    url: https://github.com/Prachita4/warehouse_worlds_models.git
+    version: main
